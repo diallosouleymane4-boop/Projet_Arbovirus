@@ -43,5 +43,4 @@ cartes/     cartes (carte_*) et figures du modèle IA (ia_*)
 ## Remarques
 
 - **Modèle sauvegardé** : `data/modele_arbovirus.pkl` dépend de la version de scikit-learn. Si le dashboard n'arrive pas à le charger, il ré-entraîne automatiquement le même modèle au démarrage (quelques secondes). Vous pouvez aussi ré-exécuter `modele1_arbovirus.ipynb`.
-- **Base fusionnée** : `data/BASE_FUSIONNEE_ARBOVIRUS.xlsx` est utilisée telle quelle. Le code qui la construit à partir des 4 bases n'est pas dans le projet. Il serait utile de l'ajouter pour que tout soit reproductible.
 - **Interprétation du modèle** : c'est un outil d'aide à l'orientation, pas un outil de diagnostic. Voir la section *Conclusion et limites* du notebook.
